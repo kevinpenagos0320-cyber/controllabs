@@ -1,30 +1,55 @@
 import { Request, Response } from 'express';
-import { UsersService } from '../services/users.service';
-import { asBody } from '../utils/validators';
 
 export class UserController {
-  public static getUsers = (_req: Request, res: Response): void => {
-    const users = UsersService.getAll();
-    res.status(200).json({ success: true, count: users.length, data: users });
+  public static createUser = (req: Request, res: Response): void => {
+    // TODO: llamar al servicio con req.body y responder 201 con el préstamo creado.
+    res.status(501).json({
+      success: false,
+      message: 'El registro de usuarios todavía no está implementado.'
+    });
   };
 
-  public static createUser = (req: Request, res: Response): void => {
-    const user = UsersService.create(asBody(req.body));
-    res.status(201).json({ success: true, data: user });
+  public static getUsersByFilter = (req: Request, res: Response): void => {
+    // TODO: tomar los filtros de req.query, llamar al servicio y responder con los resultados.
+    res.status(501).json({
+      success: false,
+      message: 'La consulta del historial todavía no está implementada.'
+    });
   };
 
   public static getUserById = (req: Request, res: Response): void => {
-    const user = UsersService.getById(String(req.params.id));
-    res.status(200).json({ success: true, data: user });
+    const { id } = req.params;
+    // TODO: pasar id a la operación de consulta y responder con el préstamo encontrado.
+    res.status(501).json({
+      success: false,
+      message: `La consulta del usuario ${id} todavía no está implementada.`
+    });
   };
 
-  public static updateUser = (req: Request, res: Response): void => {
-    const user = UsersService.update(String(req.params.id), asBody(req.body));
-    res.status(200).json({ success: true, data: user });
+  public static acceptUserInventory = (req: Request, res: Response): void => {
+    const { id } = req.params;
+    // TODO: pasar id a la operación de aceptación y responder con el resultado.
+    res.status(501).json({
+      success: false,
+      message: `La aceptación del usuario ${id} todavía no está implementada.`
+    });
   };
 
-  public static deleteUser = (req: Request, res: Response): void => {
-    const user = UsersService.softDelete(String(req.params.id));
-    res.status(200).json({ success: true, message: 'Usuario desactivado (eliminación lógica).', data: user });
+  public static changeUserEmail = (req: Request, res: Response): void => {
+    const { id } = req.params;
+   
+    res.status(501).json({
+      success: false,
+      message: `La aceptación del usuario ${id} todavía no está implementada.`
+    });
+  };
+  public static changeUserStatus = (req: Request, res: Response): void => {
+    const { id } = req.params;
+   
+    res.status(501).json({
+      success: false,
+      message: `La aceptación del usuario ${id} todavía no está implementada.`
+    });
   };
 }
+           
