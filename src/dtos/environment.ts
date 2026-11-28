@@ -4,4 +4,5 @@ export interface ICreateEnvironmentDTO {
   bloque: string;
   capacidad_pcs: string;
   estado: string;
+  
     }

@@ -5,4 +5,5 @@ export interface ICreateComputerDTO {
   tipo: string;
   room_id: number;
   estado:string
+  
 }

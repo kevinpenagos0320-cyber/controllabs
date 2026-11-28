@@ -3,4 +3,5 @@ export interface ICreateLoanDTO {
   numeroPC: number;
   nombreGuardaEntrega: string;
   instructorRecibe: string;
+  
 }
