@@ -1,4 +1,16 @@
+import { Loan, LoanFilters, LoanRepository, LoanStatus } from "./loan.repository";
+import { ICreateLoanDTO } from '../dtos/loan.dto';
+
 export class InMemoryLoanRepository implements LoanRepository {
+  findAll(filters?: LoanFilters): Promise<Loan[]> {
+      throw new Error("Method not implemented.");
+  }
+  findById(id: number): Promise<Loan | null> {
+      throw new Error("Method not implemented.");
+  }
+  updateStatus(id: number, expectedStatus: LoanStatus, status: LoanStatus): Promise<Loan | null> {
+      throw new Error("Method not implemented.");
+  }
   private readonly loans = new Map<number, Loan>();
   private nextId = 1;
 
