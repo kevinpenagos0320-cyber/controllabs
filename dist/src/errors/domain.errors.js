@@ -10,3 +10,4 @@ class DomainError extends Error {
     }
 }
 exports.DomainError = DomainError;
+exports.default = DomainError;

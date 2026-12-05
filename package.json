@@ -1,13 +1,12 @@
 {
   "name": "control-labs-api",
   "version": "1.0.0",
-  "description": "",
-  "main": "server.js",
+  "description": "ControlLabs API",
+  "main": "dist/server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "tsx watch server.ts",
     "build": "tsc",
-    "start": "node dist/server.ts"
+    "start": "node dist/server.js"
   },
   "keywords": [],
   "author": "",
@@ -24,7 +23,7 @@
   "devDependencies": {
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
-    "@types/node": "^26.6.5",
+    "@types/node": "^26.6.11",
     "@types/pg": "^8.23.1",
     "nodemon": "^3.1.14",
     "prisma": "^7.10.1",

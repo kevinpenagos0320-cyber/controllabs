@@ -9,3 +9,4 @@ export class DomainError extends Error {
     this.name = 'DomainError';
   }
 }
+export default DomainError;
