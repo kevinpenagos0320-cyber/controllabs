@@ -1,10 +1,10 @@
 import { Router } from 'express';
-import { EquipmentController } from '../controllers/equipamientos.controller';
+import { EnviromentController } from '../controllers/environment.controller';
 
 const router = Router();
 
-router.post('/', EquipmentController.createEquipment);
-router.get('/', EquipmentController.getEquipment);
-router.patch('/:id', EquipmentController.updateEquipment);
+router.post('/', EnviromentController.createEquipment);
+router.get('/', EnviromentController.getEquipment);
+router.patch('/:id', EnviromentController.updateEquipment);
 
 export default router;
